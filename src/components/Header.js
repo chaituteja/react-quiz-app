@@ -1,7 +1,9 @@
 function Header() {
   return (
     <header className="app-header">
-      <img src="logo.png" alt="logo" />
+      <a href="https://www.tejajajam.com">
+        <img src="logo.png" alt="logo" />
+      </a>
       <h1>Quiz</h1>
     </header>
   );
